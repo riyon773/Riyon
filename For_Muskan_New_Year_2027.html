@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#190d27">
+<title>For Muskan ❤️ | Happy New Year 2027</title>
+<style>
+:root{--pink:#ff83b6;--rose:#ff4f91;--cream:#fff2f7;--gold:#ffd98b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at top,#462044 0,#1d102b 45%,#100a1b 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.3;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:47px 47px;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.12}to{opacity:.42}}
+.wrap{width:min(760px,92%);margin:auto;position:relative;z-index:1}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:42px 0}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif;color:#ffc0d9}
+h1{font-size:clamp(42px,10vw,76px);line-height:1.03;margin:16px 0;color:#ffe1ec;text-shadow:0 0 24px #ff5b9c77}
+.sub{font-size:18px;color:#f5c9dc;line-height:1.6}
+.heart{font-size:54px;filter:drop-shadow(0 0 15px #ff4f91);animation:pulse 1.7s infinite}
+@keyframes pulse{50%{transform:scale(1.13)}}
+button{border:0;border-radius:999px;padding:15px 25px;background:linear-gradient(110deg,#ff75a9,#d83f83);color:white;font-weight:bold;font-size:15px;letter-spacing:.5px;box-shadow:0 8px 30px #ff4f9155;cursor:pointer}
+button:active{transform:scale(.97)}
+.gift{font-size:90px;margin:20px 0;cursor:pointer;filter:drop-shadow(0 0 18px #ff75a9);animation:bob 2s infinite}
+@keyframes bob{50%{transform:translateY(-9px) rotate(3deg)}}
+section{padding:64px 0;text-align:center}
+.card{background:#ffffff0d;border:1px solid #ffc0d933;border-radius:26px;padding:26px;box-shadow:0 18px 55px #0003;backdrop-filter:blur(8px)}
+h2{font-size:clamp(29px,7vw,42px);color:#ffd7e6;margin:0 0 16px}
+p{line-height:1.85;font-size:17px;color:#f8dce8}
+.photo-frame{width:min(300px,75vw);aspect-ratio:4/5;margin:24px auto 14px;border:3px solid #ffb3d0;border-radius:22px;overflow:hidden;box-shadow:0 0 35px #ff5b9c55;background:linear-gradient(135deg,#4c2444,#211329);display:grid;place-items:center}
+.photo-frame img{width:100%;height:100%;object-fit:cover;display:none}
+.photo-placeholder{padding:22px;color:#ffd3e3;line-height:1.6}
+.uploads{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:20px 0}
+.upload-label{display:inline-block;border:1px solid #ff9fc4;border-radius:999px;padding:12px 16px;color:#ffe3ed;font:13px Arial,sans-serif;cursor:pointer}
+input[type=file]{display:none}
+.shayari{font-size:clamp(19px,4.5vw,24px);line-height:2.05;color:#ffe2ed}
+.signature{color:var(--gold);font-style:italic;font-size:19px;margin-top:22px}
+footer{text-align:center;padding:40px 0 60px;color:#d8aabe;font:12px Arial,sans-serif;letter-spacing:1px}
+.hidden{display:none}
+.reveal{animation:rise .9s both}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.spark{position:fixed;z-index:5;pointer-events:none;animation:fall 2.5s linear forwards;font-size:20px}
+@keyframes fall{to{transform:translateY(105vh) rotate(500deg);opacity:0}}
+.note{font:12px/1.6 Arial,sans-serif;color:#d9aabd}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="hero" id="top">
+    <div class="eyebrow">A little surprise, made with love</div>
+    <div class="heart">♡</div>
+    <h1>Happy New Year<br>2027, Muskan!</h1>
+    <p class="sub">Ek chhota sa gift hai tumhare liye...<br>Open it when you're ready. 💗</p>
+    <div class="gift" id="gift" role="button" tabindex="0" aria-label="Open the gift">🎁</div>
+    <button id="openBtn">OPEN YOUR GIFT ✨</button>
+    <p class="note">Turn your sound on for the full surprise 🎶</p>
+  </section>
+
+  <div id="surprise" class="hidden">
+    <section class="reveal">
+      <div class="card">
+        <div class="eyebrow">A memory I want to keep</div>
+        <h2>My favourite person ❤️</h2>
+        <div class="photo-frame">
+          <img id="herPhoto" alt="Muskan's photo">
+          <div class="photo-placeholder" id="photoPlaceholder">📸<br>Add Muskan's favourite photo using the photo button below.</div>
+        </div>
+        <div class="uploads">
+          <label class="upload-label">＋ Add her photo<input id="photoInput" type="file" accept="image/*"></label>
+          <label class="upload-label">♫ Add Heeriye instrumental<input id="musicInput" type="file" accept="audio/*"></label>
+        </div>
+        <p class="note">Choose a photo and an audio file saved on your device. The music starts when you tap Play.</p>
+        <button id="playBtn">PLAY OUR SONG ♫</button>
+        <audio id="song" loop></audio>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="card">
+        <div class="eyebrow">A letter from Suvayan</div>
+        <h2>Dear Muskan, 💌</h2>
+        <p>Ek aur naya saal aa gaya, aur meri bas yahi wish hai ki iss saal humara pyaar aur gehra ho, humara bond aur strong ho aur hum dono har situation mein ek-dusre ka saath dein. ❤️</p>
+        <p>I don't know ki future mein kya likha hai, but I genuinely wish ki meri har aane wali New Year tere saath hi start ho. Tere saath chhoti-chhoti baaton pe hasna, ladna, manana aur ek-dusre ko samajhna — ye sab meri life ke beautiful moments hain.</p>
+        <p>Bas ek sapna hai jo main dil se poora hota dekhna chahta hoon — aaj jo hum boyfriend-girlfriend hain, kal wahi ek-dusre ke husband-wife banein. Ek din humari shaadi ho, humara apna ghar ho aur hum peeche mudkar dekhein toh lage ki humara saath aur safar kitna khoobsurat raha. 💍</p>
+        <p>I hope 2027 brings you happiness, success and countless reasons to smile. Main chahta hoon ki hum ek-dusre ke dreams support karein, saath mein grow karein aur apne future ko beautiful banayein.</p>
+        <p class="signature">With all my love,<br>Suvayan ❤️</p>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="card">
+        <div class="eyebrow">Six lines, just for you</div>
+        <h2>Ek khwaab — humara ❤️</h2>
+        <div class="shayari">
+          तेरे साथ ही हर ख्वाब सजाना चाहता हूँ,<br>
+          हर आने वाले कल में तुझे पाना चाहता हूँ।<br>
+          आज मोहब्बत है, कल रिश्ता मुकम्मल हो जाए,<br>
+          तेरे नाम से मेरी हर सुबह हो जाए।<br>
+          एक दिन दुल्हन बनकर मेरे घर तू आए,<br>
+          और हमारा ये प्यार शादी में बदल जाए। 💍
+        </div>
+        <div class="signature">Forever hoping for our beautiful tomorrow ♡</div>
+      </div>
+    </section>
+    <section class="reveal">
+      <div class="heart">❤️</div>
+      <h2>Here's to us, Muskan!</h2>
+      <p>2027 ki har khushi tumhare naam.<br>Happy New Year, meri special person! 🥹</p>
+      <button onclick="window.scrollTo({top:0,behavior:'smooth'})">BACK TO THE TOP ↑</button>
+    </section>
+  </div>
+</main>
+<footer>MADE WITH LOVE · FROM SUVAYAN TO MUSKAN · 2027</footer>
+<script>
+const openBtn=document.getElementById('openBtn'),gift=document.getElementById('gift'),surprise=document.getElementById('surprise');
+function openGift(){surprise.classList.remove('hidden');surprise.scrollIntoView({behavior:'smooth'});for(let i=0;i<42;i++){const s=document.createElement('span');s.className='spark';s.textContent=['💗','✨','💖','🌸'][i%4];s.style.left=Math.random()*100+'vw';s.style.top='-25px';s.style.animationDelay=(Math.random()*.8)+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),3400)}}
+openBtn.addEventListener('click',openGift);gift.addEventListener('click',openGift);gift.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});
+document.getElementById('photoInput').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const img=document.getElementById('herPhoto');img.src=URL.createObjectURL(f);img.style.display='block';document.getElementById('photoPlaceholder').style.display='none'});
+document.getElementById('musicInput').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const a=document.getElementById('song');a.src=URL.createObjectURL(f);document.getElementById('playBtn').textContent='PLAY OUR SONG ♫'});
+document.getElementById('playBtn').addEventListener('click',async()=>{const a=document.getElementById('song');if(!a.src){alert('First choose your Heeriye instrumental audio file.');return}try{if(a.paused){await a.play();document.getElementById('playBtn').textContent='PAUSE OUR SONG Ⅱ'}else{a.pause();document.getElementById('playBtn').textContent='PLAY OUR SONG ♫'}}catch(e){alert('Please tap Play again to start the audio.')}});
+</script>
+</body>
+</html>
